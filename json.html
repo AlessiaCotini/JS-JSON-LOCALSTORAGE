@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JSON demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./json.css">
+</head>
+  <body>
+    <div id="userDiv"class="d-flex m-5 justify-content-center bg-secondary"></div>
+<div>
+  <h1>CONTATORE</h1>
+  <p id="contatore"></p>
+</div>
+  <form id="form" class="row g-3 d-flex m-5 justify-content-center">
+    <h1>Let Us Know You</h1>
+  <div class="col-12">
+    <label for="name" class="m-1">Write your name</label>
+    <input type="text" class="form-control" id="name" placeholder="">
+  </div>
+  <div class="col-12">
+    <label for="name" class="m-1">Write your surname</label>
+    <input type="text" class="form-control" id="surname" placeholder="">
+  </div>
+  <div class="col-12">
+    <label for="name" class="m-1">Write your email</label>
+    <input type="email" class="form-control" id="email" placeholder="">
+  </div>
+  <div class="col-12">
+    <label for="name" class="m-1">Choose your password</label>
+    <input type="password" class="form-control" id="password" placeholder="Enter a strong password">
+  </div>
+   <div class="col-12">
+    <label for="name" class="m-1">Confirm your password</label>
+    <input type="password" class="form-control" id="confirmpassword" placeholder="Repeat your strong password">
+  </div>
+  <div class="col-6">
+    <button id="saveButton" type="submit" class="btn btn-success mb-3">Save</button>
+  </div>
+   <div class="col-6">
+    <button id="deleteButton" type="submit" class="btn btn-success mb-3">Confirm delete</button>
+  </div>
+</form>
+<script src="./json.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
